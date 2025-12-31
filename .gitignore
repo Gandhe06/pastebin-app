@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+**/node_modules/
+*.sqlite
+*.sqlite3
+data.sqlite
+*.zip
+/.env
+.env.local
+npm-debug.log
+package-lock.json
+/.cache
+/.vscode
